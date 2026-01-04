@@ -1,0 +1,21 @@
+{
+  "name": "pulsepoint-pull",
+  "version": "1.0.0",
+  "description": "Standalone PulsePoint data pull replication",
+  "main": "pulsepoint-pull.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node pulsepoint-pull.js",
+    "pull": "node pulsepoint-pull.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "pulsepoint",
+    "incidents",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC"
+}
